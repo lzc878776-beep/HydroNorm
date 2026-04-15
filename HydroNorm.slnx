@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/HydroNorm.Examples/HydroNorm.Examples.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/HydroNorm.Core/HydroNorm.Core.csproj" />
+    <Project Path="src/HydroNorm.Formulas/HydroNorm.Formulas.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HydroNorm.Tests/HydroNorm.Tests.csproj" />
+  </Folder>
+</Solution>
