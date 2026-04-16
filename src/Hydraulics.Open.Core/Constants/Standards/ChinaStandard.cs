@@ -101,5 +101,5 @@ public class ChinaStandard : IStandardProfile
     /// </summary>
     /// <returns>渐缩系数 / Gradual contraction coefficient.</returns>
     public double GetGradualContractionCoefficient() => 0.2;
-    public double x = 1;
+
 }
